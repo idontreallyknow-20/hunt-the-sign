@@ -1,7 +1,7 @@
 {
   "name": "Hunt the Sign",
   "short_name": "Hunt the Sign",
-  "description": "A class game for Medicine Walk by Richard Wagamese. Find eight lines from the novel and match each one to its theme, speaker or ILT question.",
+  "description": "A class game for Medicine Walk by Richard Wagamese. Twelve questions on one choice: protect someone, or turn away.",
   "lang": "en-CA",
   "start_url": "/hunt-the-sign/solo/",
   "scope": "/hunt-the-sign/solo/",

@@ -4,25 +4,54 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'">
-<title>Hunt the Sign</title>
-<meta name="description" content="A class game for Medicine Walk by Richard Wagamese. Twelve questions on one choice: protect someone, or turn away.">
+<title>Hunt the Sign Solo: 12 Questions on Medicine Walk</title>
+<meta name="description" content="A solo quiz game for Medicine Walk by Richard Wagamese. Twelve questions on one choice, protect someone or turn away, with lines and pages from the novel.">
 <link rel="canonical" href="https://idontreallyknow-20.github.io/hunt-the-sign/solo/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Joseph Leung">
+<meta name="apple-mobile-web-app-title" content="Hunt the Sign">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hunt the Sign">
-<meta property="og:title" content="Hunt the Sign">
-<meta property="og:description" content="A class game for Medicine Walk by Richard Wagamese. Twelve questions on one choice: protect someone, or turn away.">
+<meta property="og:locale" content="en_CA">
+<meta property="og:title" content="Hunt the Sign Solo: 12 Questions on Medicine Walk">
+<meta property="og:description" content="A solo quiz game for Medicine Walk by Richard Wagamese. Twelve questions on one choice, protect someone or turn away, with lines and pages from the novel.">
 <meta property="og:url" content="https://idontreallyknow-20.github.io/hunt-the-sign/solo/">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Hunt the Sign">
-<meta name="twitter:description" content="A class game for Medicine Walk by Richard Wagamese. Twelve questions on one choice: protect someone, or turn away.">
+<meta property="og:image" content="https://idontreallyknow-20.github.io/hunt-the-sign/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Hunt the Sign solo title screen: Protect someone, or turn away? Below it, a cabin, a campfire and a bear at night.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hunt the Sign Solo: 12 Questions on Medicine Walk">
+<meta name="twitter:description" content="A solo quiz game for Medicine Walk by Richard Wagamese. Twelve questions on one choice, protect someone or turn away, with lines and pages from the novel.">
+<meta name="twitter:image" content="https://idontreallyknow-20.github.io/hunt-the-sign/og-image.png">
+<meta name="twitter:image:alt" content="The Hunt the Sign solo title screen: Protect someone, or turn away? Below it, a cabin, a campfire and a bear at night.">
 <meta name="theme-color" content="#F5F1E8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#141B17" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Domine:wght@400..700&family=Nunito+Sans:wght@400;600;700;800&display=swap">
 <link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["WebApplication", "Game"],
+  "@id": "https://idontreallyknow-20.github.io/hunt-the-sign/solo/#game",
+  "name": "Hunt the Sign Solo",
+  "url": "https://idontreallyknow-20.github.io/hunt-the-sign/solo/",
+  "description": "A solo quiz game for Medicine Walk by Richard Wagamese. Twelve questions on one choice, protect someone or turn away, with lines and pages from the novel.",
+  "image": "https://idontreallyknow-20.github.io/hunt-the-sign/og-image.png",
+  "applicationCategory": "GameApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "inLanguage": "en-CA",
+  "about": { "@type": "Book", "name": "Medicine Walk", "author": { "@type": "Person", "name": "Richard Wagamese" } },
+  "creator": { "@type": "Person", "@id": "https://josephleung-site.vercel.app/#joseph", "name": "Joseph Leung", "url": "https://josephleung-site.vercel.app" }
+}
+</script>
 </head>
 <body>
 <div class="app" id="app" data-screen="title" data-who="solo">
@@ -39,16 +68,18 @@
     <button class="link" id="setBtn" data-act="settings">Settings</button>
   </header>
   <aside class="notes gut" id="notes" aria-label="Presenter notes" hidden></aside>
-  <main id="main"></main>
+  <main id="main"><noscript><div class="page gut"><div class="lost">
+    <h1>Hunt the Sign</h1>
+    <p>Twelve questions on the choices in <i>Medicine Walk</i> by Richard Wagamese. The game needs JavaScript to run.</p>
+  </div></div></noscript></main>
   <footer class="foot gut">
     <span>Wagamese, Richard. <i>Medicine Walk</i>. McClelland &amp; Stewart, 2014.</span>
-    <span>Made with AI assistance (Claude)</span>
+    <span>Site made by <a href="https://josephleung-site.vercel.app">Joseph Leung</a>. Made with AI assistance (Claude)</span>
   </footer>
 </div>
 <div class="scrim" id="scrim" hidden></div>
 <aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-h" hidden></aside>
 <div class="join" id="join" role="dialog" aria-modal="true" aria-label="Join" hidden></div>
-<noscript><p class="gut">Hunt the Sign needs JavaScript to run.</p></noscript>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script src="app.js"></script>
 </body>
