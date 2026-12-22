@@ -184,7 +184,7 @@
     if (!force && ((navigator.deviceMemory && navigator.deviceMemory <= 2) || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 2))) return;
     const go = () => {
       const tag = document.createElement('script');
-      tag.src = 'js/sky.js?v=7';
+      tag.src = 'js/sky.js?v=8';
       tag.async = true;
       document.head.appendChild(tag);
     };

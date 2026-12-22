@@ -147,6 +147,8 @@ h1, h2, p { margin: 0; }
 .join input:focus { outline: none; border-color: var(--lamp); }
 .join .btn { width: 100%; margin-top: 12px; font-size: 18px; padding: 14px; }
 .err { color: var(--no); margin-top: 12px; min-height: 1.5em; text-shadow: var(--shade); }
+.alone { margin-top: 4px; font-size: 14px; color: var(--muted); text-shadow: var(--shade); }
+.alone a { color: var(--ink); }
 .credits { position: absolute; left: 16px; bottom: 16px; font-size: 12px; color: var(--muted); text-decoration: underline; padding: 6px 0; }
 .credits.hostlink { left: auto; right: 16px; }
 

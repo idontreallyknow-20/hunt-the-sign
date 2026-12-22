@@ -159,6 +159,7 @@
           <button class="btn primary" ${joining ? 'disabled' : ''}>join</button>
         </form>
         <p class="err" role="alert">${esc(notice)}</p>
+        <p class="alone">No class on? <a href="solo/">Play it on your own</a></p>
         <a class="credits" href="credits.html">credits</a>
         <button type="button" class="credits hostlink" data-host="1">host</button>
       </div>`;
