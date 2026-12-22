@@ -45,4 +45,4 @@ Then open http://localhost:8000/hunt-the-sign/solo/. On localhost the live game 
 
 Wagamese, Richard. *Medicine Walk*. McClelland & Stewart, 2014. Full sources and licences are on the [credits page](https://idontreallyknow-20.github.io/hunt-the-sign/credits.html).
 
-Site made by [Joseph Leung](https://josephleung-site.vercel.app). Made with AI assistance (Claude).
+Site made by [Joseph Leung](https://idontreallyknow-20.github.io). Made with AI assistance (Claude).
